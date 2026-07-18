@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard Data Gizi Makanan</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script defer src="app.js"></script>
+
+<script src="dashboard.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+
+
+<script>
+
+const nama = localStorage.getItem("namaLogin");
+
+if(nama){
+
+    document.getElementById("namaUser").innerText = nama;
+
+}
+
+</script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const nama = localStorage.getItem("namaLogin");
+
+    if (nama) {
+        document.getElementById("namaUser").textContent = nama;
+    }
+
+});
+</script>
+
+</head>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const nama = localStorage.getItem("namaLogin");
+
+    if (nama) {
+        document.getElementById("namaUser").textContent = nama;
+    }
+
+});
+</script>
+
+<body>
+
+<script>
+
+if(localStorage.getItem("loggedIn")!=="true"){
+    window.location.href="login.html";
+}
+
+</script>
+
+<div class="wrapper">
+
+    
+<main class="content">
+
+    <!-- HEADER -->
+    <div class="topbar">
+
+        <div>
+            <h1>Dashboard Pengelompokkan Data Gizi Makanan</h1>
+            <p>Analisis Kandungan Gizi Makanan Sehat & Tidak Sehat</p>
+        </div>
+        
+
+        <div class="top-right">
+
+
+
+            <span id="namaUser">Pengguna</span>
+
+            <button class="logout-btn" onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- MENU -->
+    <section class="menu-dashboard">
+
+        <a href="analisis.html" class="menu-card">
+            <i class="fa-solid fa-plate-wheat"></i>
+            <h3>Analisis</h3>
+            <p>Mencari Data Kandungan Gizi Pada Makanan</p>
+        </a>
+
+        <a href="favorit.html" class="menu-card">
+            <i class="fa-solid fa-star"></i>
+            <h3>Favorit</h3>
+            <p>Daftar Makanan Favorit</p>
+        </a>
+
+        <a href="export.html" class="menu-card">
+            <i class="fa-solid fa-file-pdf"></i>
+            <h3>Export PDF</h3>
+            <p>Menyimpan Data Gizi Makanan Hasil Analisis</p>
+        </a>
+
+        <a href="riwayat.html" class="menu-card">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            <h3>Riwayat</h3>
+            <p>Riwayat Analisis Data Gizi Makanan</p>
+        </a>
+
+        <a href="statistik.html" class="menu-card">
+            <i class="fa-solid fa-chart-column"></i>
+            <h3>Statistik</h3>
+            <p>Grafik & Statistik Data Gizi Makanan</p>
+        </a>
+
+        <a href="tentang.html" class="menu-card">
+            <i class="fa-solid fa-circle-info"></i>
+            <h3>Tentang</h3>
+            <p>Informasi Aplikasi Pengelompokkan Data Gizi Makanan</p>
+        </a>
+
+    </section>
+
+    <!-- KEBUTUHAN GIZI -->
+    <section class="table-box">
+
+        <div class="table-header">
+
+            <h2>
+                <i class="fa-solid fa-chart-column"></i>
+                Kebutuhan Gizi Harian Pada Remaja 
+            </h2>
+
+        </div>
+
+        <table class="tabel">
+
+            <thead>
+
+                <tr>
+
+                    <th>Data Gizi</th>
+
+                    <th>Laki-laki</th>
+
+                    <th>Perempuan</th>
+
+                    <th>Maksimal</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Kalori</td>
+                    <td>2650 kkal</td>
+                    <td>2100 kkal</td>
+                    <td>3000 kkal</td>
+                </tr>
+
+                <tr>
+                    <td>Protein</td>
+                    <td>75 g</td>
+                    <td>65 g</td>
+                    <td>150 g</td>
+                </tr>
+
+                <tr>
+                    <td>Lemak</td>
+                    <td>80 g</td>
+                    <td>70 g</td>
+                    <td>85 g</td>
+                </tr>
+
+                <tr>
+                    <td>Karbohidrat</td>
+                    <td>400 g</td>
+                    <td>300 g</td>
+                    <td>450 g</td>
+                </tr>
+
+                <tr>
+                    <td>Gula</td>
+                    <td>&lt;50 g</td>
+                    <td>&lt;50 g</td>
+                    <td>50 g</td>
+                </tr>
+
+                <tr>
+                    <td>Serat</td>
+                    <td>37 g</td>
+                    <td>29 g</td>
+                    <td>50 g</td>
+                </tr>
+
+                <tr>
+                    <td>Air</td>
+                    <td>2.5 Liter</td>
+                    <td>2.3 Liter</td>
+                    <td>3 Liter</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+         <footer class="footer">
+        
+            <p>
+
+
+            </p>
+
+        </footer>
+
+
+</main>
+        
+    </div>
+
+</div>
+
+<script>
+
+function logout(){
+
+localStorage.removeItem("loggedIn");
+
+window.location.href="login.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

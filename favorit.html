@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Favorit</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div>
+
+            <h1>⭐ Daftar Makanan Favorit</h1>
+
+            <p>Makanan yang telah disimpan sebagai favorit</p>
+
+        </div>
+
+        <button
+        class="logout-btn"
+        onclick="location.href='index.html'">
+
+            Dashboard
+
+        </button>
+
+    </div>
+
+
+    <div class="card">
+
+        <h2>Favorit Saya</h2>
+
+        <table class="tabel">
+
+            <thead>
+
+                <tr>
+
+                    <th>No</th>
+
+                    <th>Nama Makanan</th>
+
+                    <th>Status</th>
+
+                    <th>Skor</th>
+
+                    <th>Aksi</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="favoritBody">
+
+            </tbody>
+
+        </table>
+
+        <br>
+
+        <center>
+
+            <button
+            class="btn-hapus"
+            onclick="hapusSemuaFavorit()">
+
+                🗑 Hapus Semua Favorit
+
+            </button>
+
+        </center>
+
+    </div>
+
+</div>
+
+<script src="favorit.js"></script>
+
+</body>
+
+</html>

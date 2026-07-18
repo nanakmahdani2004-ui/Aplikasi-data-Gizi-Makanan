@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Export PDF - Data Gizi Makanan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script defer src="export.js"></script>
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+    <div class="page-header">
+
+        <div>
+
+            <h1>📄Export PDF</h1>
+
+            <p>
+                Daftar makanan yang siap diexport menjadi PDF
+            </p>
+
+        </div>
+
+        <a href="index.html" class="dashboard-btn">
+
+            <i class="fa-solid fa-house"></i>
+
+            Dashboard
+
+        </a>
+
+    </div>
+
+   <div class="content-card">
+
+    <div class="judul-data">
+
+        <h2>Data Makanan</h2>
+
+    </div>
+
+    <table class="data-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>No</th>
+
+                    <th>Nama</th>
+
+                    <th>Status</th>
+
+                    <th>Skor</th>
+
+                    <th>Aksi</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="listPDF">
+
+            </tbody>
+
+        </table>
+
+        <div class="button-group">
+
+            <button
+                class="btn-primary"
+                onclick="exportSemua()">
+
+                Export Semua
+
+            </button>
+
+            <button
+                class="btn-danger"
+                onclick="hapusSemua()">
+
+                Hapus Semua
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="storage.js"></script>
+
+<script src="exportpdf.js"></script>
+</body>

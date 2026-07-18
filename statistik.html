@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Statistik Analisis Gizi</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+
+        <div>
+
+            <h1>📊 Statistik Analisis Gizi</h1>
+
+            <p>Grafik Hasil Analisis Makanan</p>
+
+        </div>
+
+        <button
+            class="logout-btn"
+            onclick="location.href='index.html'">
+
+            Dashboard
+
+        </button>
+
+    </div>
+
+
+    <!-- RINGKASAN -->
+    <div class="card">
+
+        <h2>Ringkasan Statistik</h2>
+
+        <div class="stat-box">
+
+            <div class="item">
+
+                <h3 id="totalData">0</h3>
+
+                <p>Total Analisis</p>
+
+            </div>
+
+            <div class="item">
+
+                <h3 id="totalSehat">0</h3>
+
+                <p>Sangat Sehat</p>
+
+            </div>
+
+            <div class="item">
+
+                <h3 id="totalCukup">0</h3>
+
+                <p>Cukup Sehat</p>
+
+            </div>
+
+            <div class="item">
+
+                <h3 id="totalTidak">0</h3>
+
+                <p>Tidak Sehat</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==========================
+GRAFIK BATANG
+========================== -->
+
+<div class="card">
+
+    <h2>Grafik Batang</h2>
+
+    <div class="chart-box">
+
+        <canvas id="barChart"></canvas>
+
+    </div>
+
+</div>
+
+<!-- ==========================
+GRAFIK PIE
+========================== -->
+
+<div class="card">
+
+    <h2>Grafik Pie</h2>
+
+    <div class="chart-pie">
+
+        <canvas id="pieChart"></canvas>
+
+    </div>
+
+</div>
+
+<!-- Statistik -->
+<script src="storage.js"></script>
+
+<script src="statistik.js"></script>
+</body>
+
+</html>
